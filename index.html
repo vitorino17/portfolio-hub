@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guilherme Vitorino de Alcântara · Portfólio</title>
+  <meta name="description" content="Portfólio de Guilherme Vitorino de Alcântara, estudante de Ciência de Dados e Machine Learning. Projetos em Python, Flask, SQL e Power BI.">
+  <meta property="og:title" content="Guilherme Vitorino de Alcântara · Portfólio">
+  <meta property="og:description" content="Estudante de Ciência de Dados e Machine Learning. Projetos em Python, Flask, SQL e Power BI.">
+  <meta property="og:image" content="assets/techfix-painel.png">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231d4ed8'/><text x='50' y='66' font-size='48' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>GV</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="largura topo-conteudo">
+      <a href="#inicio" class="marca">Guilherme Vitorino</a>
+      <nav aria-label="Seções">
+        <a href="#projetos">Projetos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="largura">
+        <p class="sobretitulo">Ciência de Dados · Desenvolvimento · Banco de Dados</p>
+        <h1>Guilherme Vitorino de Alcântara</h1>
+        <p class="resumo">
+          Estudante de <strong>Ciência de Dados e Machine Learning</strong> no CEUB, em Brasília.
+          Construo sistemas com <strong>Python, Java e SQL</strong> e transformo dados em decisões
+          com <strong>Power BI</strong>. Busco estágio ou vaga júnior em desenvolvimento,
+          análise de dados, banco de dados ou inteligência artificial.
+        </p>
+        <div class="acoes">
+          <a class="botao" href="#projetos">Ver projetos</a>
+          <a class="botao secundario" href="https://github.com/vitorino17/portfolioHUB/raw/main/Curriculo.Guilherme.Alcantara.pdf" target="_blank" rel="noopener">Baixar currículo (PDF)</a>
+        </div>
+        <ul class="links-rapidos">
+          <li><a href="https://github.com/vitorino17" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/guilherme-alc%C3%A2ntara170824/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:gv.alcantara17@gmail.com">gv.alcantara17@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao">
+      <div class="largura">
+        <h2>Projetos</h2>
+
+        <article class="destaque">
+          <div class="destaque-texto">
+            <p class="etiqueta">Projeto em destaque</p>
+            <h3>🔧 TechFix: gestão para assistências técnicas</h3>
+            <p>
+              Sistema web completo para controlar clientes, estoque de peças, ordens de serviço e
+              faturamento. Resolve um problema real de lojas pequenas que ainda usam caderno ou planilha.
+            </p>
+            <ul class="lista">
+              <li>Ordens de serviço com baixa automática de estoque e devolução ao cancelar</li>
+              <li>Painel com faturamento por mês, ordens por status e alerta de estoque baixo</li>
+              <li>Perfis de administrador e técnico, limite de tentativas de login, CSRF e CSP</li>
+              <li>18 testes automatizados rodando em SQLite e MySQL no GitHub Actions</li>
+              <li>Publicado na nuvem com Render, pronto para banco MySQL (TiDB Cloud)</li>
+            </ul>
+            <ul class="tags">
+              <li>Python</li><li>Flask</li><li>SQL</li><li>MySQL</li><li>pytest</li><li>HTML/CSS</li>
+            </ul>
+            <div class="acoes">
+              <a class="botao" href="https://github.com/vitorino17/techfix" target="_blank" rel="noopener">Ver código no GitHub</a>
+            </div>
+          </div>
+          <div class="destaque-imagens">
+            <img src="assets/techfix-painel.png" alt="Painel do TechFix com faturamento, ordens por status e últimas ordens" class="print-computador" loading="lazy">
+            <img src="assets/techfix-celular.png" alt="TechFix aberto no celular" class="print-celular" loading="lazy">
+          </div>
+        </article>
+
+        <div class="grade projetos">
+          <article class="cartao">
+            <p class="etiqueta">Business Intelligence · em grupo</p>
+            <h3>📊 Criminalidade nos estados brasileiros</h3>
+            <p>
+              Dashboard em Power BI com dados abertos do SINESP para apoiar uma secretaria de
+              segurança pública a decidir onde priorizar ações de prevenção.
+            </p>
+            <ul class="lista">
+              <li>Tratamento dos dados no Power Query (tipagem, duplicados, tabela de regiões)</li>
+              <li>16 medidas em DAX: participação nacional, variação anual, perfil dos crimes</li>
+              <li>Hipóteses definidas antes da análise e conferência dos números no Excel</li>
+            </ul>
+            <ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Excel</li></ul>
+          </article>
+
+          <article class="cartao">
+            <p class="etiqueta">Ciência de Dados</p>
+            <h3>🐍 Introdução à Ciência de Dados</h3>
+            <p>
+              Exercícios de funções em Python resolvidos em notebooks: cálculos, conversões,
+              validação de entradas e filtros de listas.
+            </p>
+            <ul class="tags"><li>Python</li><li>Jupyter</li><li>Google Colab</li></ul>
+            <a class="link" href="https://github.com/vitorino17/Introdu-o-a-Ci-ncias-de-Dados" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
+
+          <article class="cartao">
+            <p class="etiqueta">Fundamentos</p>
+            <h3>🧠 Lógica de Programação</h3>
+            <p>
+              Listas de exercícios em Python: manipulação de listas, list comprehension,
+              laços, condicionais e leitura de arquivos.
+            </p>
+            <ul class="tags"><li>Python</li><li>Algoritmos</li></ul>
+            <a class="link" href="https://github.com/vitorino17/Logica" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
+
+          <article class="cartao">
+            <p class="etiqueta">Senac DF · 2024</p>
+            <h3>🖥️ Sistema integrado com banco de dados</h3>
+            <p>
+              Projeto integrado do curso de Desenvolvimento de Sistemas: interface gráfica em
+              Tkinter, lógica de back-end em Python e Java, e persistência em MySQL.
+            </p>
+            <ul class="tags"><li>Python</li><li>Tkinter</li><li>Java</li><li>MySQL</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="secao alternada">
+      <div class="largura">
+        <h2>Habilidades</h2>
+        <div class="grade habilidades">
+          <div>
+            <h3>Linguagens</h3>
+            <ul class="tags"><li>Python</li><li>Java</li><li>SQL</li><li>HTML/CSS</li><li>JavaScript (básico)</li></ul>
+          </div>
+          <div>
+            <h3>Dados e BI</h3>
+            <ul class="tags"><li>Pandas</li><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Excel</li></ul>
+          </div>
+          <div>
+            <h3>Back-end e banco</h3>
+            <ul class="tags"><li>Flask</li><li>MySQL</li><li>SQLite</li><li>Modelagem relacional</li></ul>
+          </div>
+          <div>
+            <h3>Ferramentas</h3>
+            <ul class="tags"><li>Git e GitHub</li><li>GitHub Actions</li><li>pytest</li><li>VS Code</li><li>NetBeans</li><li>Render</li></ul>
+          </div>
+          <div>
+            <h3>Conceitos</h3>
+            <ul class="tags"><li>Estruturas de dados</li><li>Algoritmos</li><li>Clean Code</li><li>Segurança web</li><li>Fundamentos de ML</li></ul>
+          </div>
+          <div>
+            <h3>Comportamentais</h3>
+            <ul class="tags"><li>Atenção aos detalhes</li><li>Organização</li><li>Raciocínio lógico</li><li>Resolução de problemas</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="trajetoria" class="secao">
+      <div class="largura">
+        <h2>Trajetória</h2>
+        <ol class="linha-do-tempo">
+          <li>
+            <span class="periodo">2026 · cursando</span>
+            <h3>Bacharelado em Ciência de Dados e Machine Learning</h3>
+            <p>Centro Universitário de Brasília (CEUB)</p>
+          </li>
+          <li>
+            <span class="periodo">03/2024 – 07/2024</span>
+            <h3>Auxiliar financeiro</h3>
+            <p>Vidranno Comércio de Vidros e Alumínios · Taguatinga, DF. Fechamento de caixa,
+              conciliação bancária e emissão de notas fiscais.</p>
+          </li>
+          <li>
+            <span class="periodo">2024</span>
+            <h3>Desenvolvimento de Sistemas (Projeto Integrado)</h3>
+            <p>Senac DF · lógica de programação, arquitetura de sistemas, Python, Java e MySQL.</p>
+          </li>
+          <li>
+            <span class="periodo">Idiomas</span>
+            <h3>Português nativo · Inglês básico (cursando)</h3>
+            <p>Invictus Idiomas</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contato" class="secao alternada">
+      <div class="largura contato">
+        <h2>Vamos conversar?</h2>
+        <p>Disponível para estágio, trainee ou vaga júnior, presencial, híbrida ou remota.</p>
+        <div class="acoes centro">
+          <a class="botao" href="mailto:gv.alcantara17@gmail.com">Enviar e-mail</a>
+          <a class="botao secundario" href="https://www.linkedin.com/in/guilherme-alc%C3%A2ntara170824/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="botao secundario" href="https://github.com/vitorino17" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <p class="local">Brasília, DF · Brasil</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="largura">
+      Feito com HTML e CSS, publicado no GitHub Pages ·
+      <a href="https://github.com/vitorino17/portfolio-hub" target="_blank" rel="noopener">código do site</a>
+    </div>
+  </footer>
+</body>
+</html>
